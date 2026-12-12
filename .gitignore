@@ -1,0 +1,14 @@
+.dart_tool/
+.pub/
+build/
+.gradle/
+.idea/
+.vscode/
+*.iml
+android/local.properties
+android/key.properties
+android/app/google-services.json
+android/app/release/
+android/.kotlin/
+# Widget Preview related
+.widget_preview/
