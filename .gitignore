@@ -10,5 +10,6 @@ android/key.properties
 android/app/google-services.json
 android/app/release/
 android/.kotlin/
+assets/audio/
 # Widget Preview related
 .widget_preview/
